@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "source_text": "2019.txt",
+    "text_length": 1931,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "嫦娥四号探测器成功发射",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "嫦娥四号探测器成功发射,第二艘航母出海试航"
+    },
+    {
+      "keyword": "脱贫攻坚",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 3,
+      "context_example": "这一年,脱贫攻坚传来很多好消息"
+    },
+    {
+      "keyword": "改革开放 40 周年",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "这一年,我们隆重庆祝改革开放 40 周年"
+    },
+    {
+      "keyword": "粤港澳大湾区",
+      "type": "地名",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "粤港澳大湾区建设等国家战略稳步实施"
+    },
+    {
+      "keyword": "高质量发展",
+      "type": "名词",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "推动经济高质量发展,加快新旧动能转换"
+    },
+    {
+      "keyword": "撸起袖子干",
+      "type": "动宾短语",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "这些成就是全国各族人民撸起袖子干出来的"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "继续推动构建人类命运共同体"
+    },
+    {
+      "keyword": "减税降费",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "减税降费政策措施要落地生根"
+    },
+    {
+      "keyword": "生机勃勃",
+      "type": "形容词",
+      "categories": [
+        "经济",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "深圳前海生机勃勃,上海张江活力四射"
+    },
+    {
+      "keyword": "驻村干部",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "280 多万驻村干部、第一书记,工作很投入"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 3,
+      "keywords": [
+        "脱贫攻坚",
+        "减税降费",
+        "驻村干部"
+      ]
+    },
+    "国际形势": {
+      "count": 1,
+      "keywords": [
+        "人类命运共同体"
+      ]
+    },
+    "经济": {
+      "count": 5,
+      "keywords": [
+        "改革开放 40 周年",
+        "粤港澳大湾区",
+        "高质量发展",
+        "减税降费",
+        "生机勃勃"
+      ]
+    },
+    "科技": {
+      "count": 1,
+      "keywords": [
+        "嫦娥四号探测器成功发射"
+      ]
+    },
+    "文化": {
+      "count": 0,
+      "keywords": []
+    },
+    "体育": {
+      "count": 0,
+      "keywords": []
+    },
+    "环境": {
+      "count": 0,
+      "keywords": []
+    },
+    "政治": {
+      "count": 3,
+      "keywords": [
+        "改革开放 40 周年",
+        "粤港澳大湾区",
+        "驻村干部"
+      ]
+    },
+    "社会": {
+      "count": 3,
+      "keywords": [
+        "脱贫攻坚",
+        "撸起袖子干",
+        "生机勃勃"
+      ]
+    },
+    "军事": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 10,
+    "type_distribution": {
+      "事件": 3,
+      "地名": 1,
+      "形容词": 1,
+      "名词": 4,
+      "动宾短语": 1
+    },
+    "top_categories": [
+      "经济",
+      "民生",
+      "政治"
+    ]
+  }
+}

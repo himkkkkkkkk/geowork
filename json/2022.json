@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "source_text": "2022.txt",
+    "text_length": 1534,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "庆祝中国共产党成立一百周年",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "七月一日,我们隆重庆祝中国共产党成立一百周年。"
+    },
+    {
+      "keyword": "党的十九届六中全会",
+      "type": "事件",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "党的十九届六中全会通过了党的第三个历史决议。"
+    },
+    {
+      "keyword": "北京冬奥会",
+      "type": "事件",
+      "categories": [
+        "体育",
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "再过一个多月,北京冬奥会、冬残奥会就要开幕了。"
+    },
+    {
+      "keyword": "脱贫攻坚",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "全面小康、摆脱贫困是我们党给人民的交代。"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "世界各国风雨同舟、团结合作,才能书写构建人类命运共同体的新篇章。"
+    },
+    {
+      "keyword": "黄河安澜",
+      "type": "名词",
+      "categories": [
+        "环境",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "黄河安澜是中华儿女的千年期盼。"
+    },
+    {
+      "keyword": "北京",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我在北京向大家致以新年祝福！"
+    },
+    {
+      "keyword": "坚韧不拔",
+      "type": "形容词",
+      "categories": [
+        "社会",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "我们看到的、感悟到的中国,是一个坚韧不拔、欣欣向荣的中国。"
+    },
+    {
+      "keyword": "踔厉奋发、笃行不怠",
+      "type": "动宾短语",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我们唯有踔厉奋发、笃行不怠,方能不负历史、不负时代、不负人民。"
+    },
+    {
+      "keyword": "疫情防控",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "全国上下防控疫情坚决有力。"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 2,
+      "keywords": [
+        "脱贫攻坚",
+        "疫情防控"
+      ]
+    },
+    "国际形势": {
+      "count": 3,
+      "keywords": [
+        "北京冬奥会",
+        "人类命运共同体",
+        "疫情防控"
+      ]
+    },
+    "经济": {
+      "count": 0,
+      "keywords": []
+    },
+    "科技": {
+      "count": 0,
+      "keywords": []
+    },
+    "文化": {
+      "count": 2,
+      "keywords": [
+        "庆祝中国共产党成立一百周年",
+        "坚韧不拔"
+      ]
+    },
+    "体育": {
+      "count": 1,
+      "keywords": [
+        "北京冬奥会"
+      ]
+    },
+    "环境": {
+      "count": 1,
+      "keywords": [
+        "黄河安澜"
+      ]
+    },
+    "政治": {
+      "count": 6,
+      "keywords": [
+        "庆祝中国共产党成立一百周年",
+        "党的十九届六中全会",
+        "脱贫攻坚",
+        "人类命运共同体",
+        "北京",
+        "踔厉奋发、笃行不怠"
+      ]
+    },
+    "社会": {
+      "count": 4,
+      "keywords": [
+        "黄河安澜",
+        "北京",
+        "坚韧不拔",
+        "踔厉奋发、笃行不怠"
+      ]
+    },
+    "军事": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 10,
+    "type_distribution": {
+      "事件": 4,
+      "地名": 1,
+      "形容词": 1,
+      "名词": 3,
+      "动宾短语": 1
+    },
+    "top_categories": [
+      "政治",
+      "社会",
+      "国际形势"
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "source_text": "2014.txt",
+    "text_length": 1024,
+    "processed_date": "2023-10-05"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "全面深化改革",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "2013 年,我们对全面深化改革作出总体部署"
+    },
+    {
+      "keyword": "中华民族伟大复兴的中国梦",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "中国人民追寻实现中华民族伟大复兴的中国梦"
+    },
+    {
+      "keyword": "全国各族人民",
+      "type": "地名",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我向全国各族人民,向香港特别行政区同胞和澳门特别行政区同胞"
+    },
+    {
+      "keyword": "世界各国",
+      "type": "地名",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 2,
+      "context_example": "向世界各国和各地区的朋友们,致以新年的祝福"
+    },
+    {
+      "keyword": "公平正义",
+      "type": "形容词",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "让社会变得更加公平正义"
+    },
+    {
+      "keyword": "改革",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 3,
+      "context_example": "2014 年,我们将在改革的道路上迈出新的步伐"
+    },
+    {
+      "keyword": "战胜困难和挑战",
+      "type": "动宾短语",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我们共同战胜了各种困难和挑战"
+    },
+    {
+      "keyword": "守望相助",
+      "type": "动宾短语",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "应该守望相助、同舟共济、共同发展"
+    },
+    {
+      "keyword": "艰苦奋斗",
+      "type": "动宾短语",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我们要谦虚谨慎、艰苦奋斗"
+    },
+    {
+      "keyword": "人民解放军",
+      "type": "名词",
+      "categories": [
+        "军事"
+      ],
+      "frequency": 1,
+      "context_example": "许多人民解放军和武警官兵、公安干警正在履行光荣使命"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 2,
+      "keywords": [
+        "公平正义",
+        "充满希望"
+      ]
+    },
+    "国际形势": {
+      "count": 3,
+      "keywords": [
+        "世界各国",
+        "守望相助",
+        "共同发展"
+      ]
+    },
+    "经济": {
+      "count": 2,
+      "keywords": [
+        "全面深化改革",
+        "改革"
+      ]
+    },
+    "政治": {
+      "count": 3,
+      "keywords": [
+        "全面深化改革",
+        "中华民族伟大复兴的中国梦",
+        "改革"
+      ]
+    },
+    "社会": {
+      "count": 4,
+      "keywords": [
+        "全国各族人民",
+        "公平正义",
+        "战胜困难和挑战",
+        "艰苦奋斗"
+      ]
+    },
+    "文化": {
+      "count": 1,
+      "keywords": [
+        "中华民族伟大复兴的中国梦"
+      ]
+    },
+    "军事": {
+      "count": 1,
+      "keywords": [
+        "人民解放军"
+      ]
+    },
+    "科技": {
+      "count": 0,
+      "keywords": []
+    },
+    "体育": {
+      "count": 0,
+      "keywords": []
+    },
+    "环境": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 10,
+    "type_distribution": {
+      "事件": 2,
+      "地名": 2,
+      "形容词": 1,
+      "名词": 2,
+      "动宾短语": 3
+    },
+    "top_categories": [
+      "社会",
+      "政治",
+      "国际形势"
+    ]
+  }
+}

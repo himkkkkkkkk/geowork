@@ -1,0 +1,410 @@
+{
+  "metadata": {
+    "source_text": "2026.txt",
+    "text_length": 1453,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "十四五",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "2025 年是\"十四五\"收官之年。"
+    },
+    {
+      "keyword": "中国人民抗日战争暨世界反法西斯战争胜利 80 周年",
+      "type": "事件",
+      "categories": [
+        "文化",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "我们隆重纪念中国人民抗日战争暨世界反法西斯战争胜利 80 周年,设立台湾光复纪念日。"
+    },
+    {
+      "keyword": "经济总量",
+      "type": "名词",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "我国经济总量连续跨越新关口,今年预计达到 140 万亿元。"
+    },
+    {
+      "keyword": "新质生产力",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "创新创造催生了新质生产力,也让生活更加多姿多彩。"
+    },
+    {
+      "keyword": "人工智能大模型",
+      "type": "名词",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "人工智能大模型你追我赶,芯片自主研发有了新突破。"
+    },
+    {
+      "keyword": "首艘电磁弹射型航母",
+      "type": "名词",
+      "categories": [
+        "军事",
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "首艘电磁弹射型航母正式入列。"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "愿同各国携手促进世界和平发展,推动构建人类命运共同体。"
+    },
+    {
+      "keyword": "一国两制",
+      "type": "名词",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "要坚定不移贯彻\"一国两制\"方针,支持港澳更好融入国家发展大局。"
+    },
+    {
+      "keyword": "十五五",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "2026 年是\"十五五\"开局之年。"
+    },
+    {
+      "keyword": "共同富裕",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "推进全体人民共同富裕,续写中国奇迹新篇章。"
+    },
+    {
+      "keyword": "上合组织天津峰会",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "上合组织天津峰会、全球妇女峰会成功举办,海南自贸港全岛封关运作。"
+    },
+    {
+      "keyword": "全球治理倡议",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "我提出全球治理倡议,推动建设更加公正合理的全球治理体系。"
+    },
+    {
+      "keyword": "获得感幸福感安全感",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "人民群众获得感幸福感安全感不断增强。"
+    },
+    {
+      "keyword": "新就业群体",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "过去一年,新就业群体权益有了进一步保障。"
+    },
+    {
+      "keyword": "适老化改造",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "适老化改造给老年人带来方便,育儿家庭每月多了 300 元补贴。"
+    },
+    {
+      "keyword": "育儿家庭",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "适老化改造给老年人带来方便,育儿家庭每月多了 300 元补贴。"
+    },
+    {
+      "keyword": "西藏",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "我到西藏、新疆出席庆祝活动,从雪域高原到天山南北。"
+    },
+    {
+      "keyword": "新疆",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "我到西藏、新疆出席庆祝活动,从雪域高原到天山南北。"
+    },
+    {
+      "keyword": "海南自贸港",
+      "type": "地名",
+      "categories": [
+        "经济",
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "上合组织天津峰会、全球妇女峰会成功举办,海南自贸港全岛封关运作。"
+    },
+    {
+      "keyword": "文博",
+      "type": "名词",
+      "categories": [
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "文博热、非遗热不断升温,世界遗产再添新员。"
+    },
+    {
+      "keyword": "非遗",
+      "type": "名词",
+      "categories": [
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "文博热、非遗热不断升温,世界遗产再添新员。"
+    },
+    {
+      "keyword": "悟空",
+      "type": "名词",
+      "categories": [
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "悟空和哪吒风靡全球,古韵国风成为年轻人眼中的\"顶流审美\"。"
+    },
+    {
+      "keyword": "哪吒",
+      "type": "名词",
+      "categories": [
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "悟空和哪吒风靡全球,古韵国风成为年轻人眼中的\"顶流审美\"。"
+    },
+    {
+      "keyword": "城超",
+      "type": "名词",
+      "categories": [
+        "体育",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "文旅市场人气火爆,\"城超\"\"村超\"热闹非凡,冰雪运动点燃冬日激情。"
+    },
+    {
+      "keyword": "村超",
+      "type": "名词",
+      "categories": [
+        "体育",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "文旅市场人气火爆,\"城超\"\"村超\"热闹非凡,冰雪运动点燃冬日激情。"
+    },
+    {
+      "keyword": "冰雪运动",
+      "type": "名词",
+      "categories": [
+        "体育"
+      ],
+      "frequency": 1,
+      "context_example": "文旅市场人气火爆,\"城超\"\"村超\"热闹非凡,冰雪运动点燃冬日激情。"
+    },
+    {
+      "keyword": "天问二号",
+      "type": "名词",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "天问二号开启\"追星\"之旅,雅下水电工程开工建设。"
+    },
+    {
+      "keyword": "芯片",
+      "type": "名词",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "人工智能大模型你追我赶,芯片自主研发有了新突破。"
+    },
+    {
+      "keyword": "绿水青山",
+      "type": "名词",
+      "categories": [
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "绿水青山成为亮丽底色,人民群众获得感幸福感安全感不断增强。"
+    },
+    {
+      "keyword": "踔厉奋发",
+      "type": "形容词",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "5 年来,我们踔厉奋发、勇毅前行,克服重重困难挑战。"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 7,
+      "keywords": [
+        "共同富裕",
+        "获得感幸福感安全感",
+        "新就业群体",
+        "适老化改造",
+        "育儿家庭",
+        "西藏",
+        "新疆"
+      ]
+    },
+    "国际形势": {
+      "count": 4,
+      "keywords": [
+        "人类命运共同体",
+        "上合组织天津峰会",
+        "全球治理倡议",
+        "海南自贸港"
+      ]
+    },
+    "经济": {
+      "count": 6,
+      "keywords": [
+        "十四五",
+        "经济总量",
+        "新质生产力",
+        "十五五",
+        "共同富裕",
+        "海南自贸港"
+      ]
+    },
+    "科技": {
+      "count": 5,
+      "keywords": [
+        "新质生产力",
+        "人工智能大模型",
+        "首艘电磁弹射型航母",
+        "天问二号",
+        "芯片"
+      ]
+    },
+    "文化": {
+      "count": 7,
+      "keywords": [
+        "中国人民抗日战争暨世界反法西斯战争胜利 80 周年",
+        "文博",
+        "非遗",
+        "悟空",
+        "哪吒",
+        "城超",
+        "村超"
+      ]
+    },
+    "体育": {
+      "count": 3,
+      "keywords": [
+        "城超",
+        "村超",
+        "冰雪运动"
+      ]
+    },
+    "环境": {
+      "count": 1,
+      "keywords": [
+        "绿水青山"
+      ]
+    },
+    "政治": {
+      "count": 11,
+      "keywords": [
+        "十四五",
+        "中国人民抗日战争暨世界反法西斯战争胜利 80 周年",
+        "人类命运共同体",
+        "一国两制",
+        "十五五",
+        "共同富裕",
+        "上合组织天津峰会",
+        "全球治理倡议",
+        "西藏",
+        "新疆",
+        "踔厉奋发"
+      ]
+    },
+    "社会": {
+      "count": 2,
+      "keywords": [
+        "新就业群体",
+        "踔厉奋发"
+      ]
+    },
+    "军事": {
+      "count": 1,
+      "keywords": [
+        "首艘电磁弹射型航母"
+      ]
+    }
+  },
+  "statistics": {
+    "total_keywords": 30,
+    "type_distribution": {
+      "事件": 5,
+      "地名": 3,
+      "形容词": 1,
+      "名词": 21,
+      "动宾短语": 0
+    },
+    "top_categories": [
+      "政治",
+      "民生",
+      "文化"
+    ]
+  }
+}

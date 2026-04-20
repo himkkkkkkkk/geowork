@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "source_text": "2024.txt",
+    "text_length": 1642,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "疫情防控平稳转段",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "疫情防控平稳转段,我国经济持续回升向好"
+    },
+    {
+      "keyword": "C919 大飞机实现商飞",
+      "type": "事件",
+      "categories": [
+        "科技",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "C919 大飞机实现商飞,国产大型邮轮完成试航"
+    },
+    {
+      "keyword": "乡村振兴",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "经济",
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "粮食生产'二十连丰',绿水青山成色更足,乡村振兴展现新气象"
+    },
+    {
+      "keyword": "粤港澳大湾区",
+      "type": "地名",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "粤港澳大湾区勇立潮头"
+    },
+    {
+      "keyword": "高质量发展",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 2,
+      "context_example": "高质量发展扎实推进"
+    },
+    {
+      "keyword": "接续奋斗",
+      "type": "动宾短语",
+      "categories": [
+        "社会",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "2023 年,我们接续奋斗、砥砺前行"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "推动构建人类命运共同体,建设更加美好的世界"
+    },
+    {
+      "keyword": "新能源汽车",
+      "type": "名词",
+      "categories": [
+        "科技",
+        "经济",
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "新能源汽车、锂电池、光伏产品给中国制造增添了新亮色"
+    },
+    {
+      "keyword": "杭州亚运会",
+      "type": "事件",
+      "categories": [
+        "体育",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "成都大运会、杭州亚运会精彩纷呈"
+    },
+    {
+      "keyword": "就业",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 2,
+      "context_example": "一些群众就业、生活遇到困难"
+    },
+    {
+      "keyword": "坚实",
+      "type": "形容词",
+      "categories": [
+        "经济",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "这一年的步伐,我们走得很坚实"
+    },
+    {
+      "keyword": "北京",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我在北京向大家致以新年的祝福"
+    },
+    {
+      "keyword": "中国式现代化",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "我们要坚定不移推进中国式现代化"
+    },
+    {
+      "keyword": "一带一路",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "第三届'一带一路'国际合作高峰论坛"
+    },
+    {
+      "keyword": "绿水青山",
+      "type": "名词",
+      "categories": [
+        "环境",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "绿水青山成色更足,乡村振兴展现新气象"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 3,
+      "keywords": [
+        "疫情防控平稳转段",
+        "乡村振兴",
+        "就业"
+      ]
+    },
+    "国际形势": {
+      "count": 2,
+      "keywords": [
+        "人类命运共同体",
+        "一带一路"
+      ]
+    },
+    "经济": {
+      "count": 9,
+      "keywords": [
+        "C919 大飞机实现商飞",
+        "乡村振兴",
+        "粤港澳大湾区",
+        "高质量发展",
+        "新能源汽车",
+        "坚实",
+        "中国式现代化",
+        "一带一路",
+        "绿水青山"
+      ]
+    },
+    "科技": {
+      "count": 2,
+      "keywords": [
+        "C919 大飞机实现商飞",
+        "新能源汽车"
+      ]
+    },
+    "文化": {
+      "count": 1,
+      "keywords": [
+        "杭州亚运会"
+      ]
+    },
+    "体育": {
+      "count": 1,
+      "keywords": [
+        "杭州亚运会"
+      ]
+    },
+    "环境": {
+      "count": 3,
+      "keywords": [
+        "乡村振兴",
+        "新能源汽车",
+        "绿水青山"
+      ]
+    },
+    "政治": {
+      "count": 7,
+      "keywords": [
+        "疫情防控平稳转段",
+        "粤港澳大湾区",
+        "高质量发展",
+        "接续奋斗",
+        "人类命运共同体",
+        "北京",
+        "中国式现代化"
+      ]
+    },
+    "社会": {
+      "count": 4,
+      "keywords": [
+        "接续奋斗",
+        "就业",
+        "坚实",
+        "北京"
+      ]
+    },
+    "军事": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 15,
+    "type_distribution": {
+      "事件": 4,
+      "地名": 2,
+      "形容词": 1,
+      "名词": 7,
+      "动宾短语": 1
+    },
+    "top_categories": [
+      "经济",
+      "政治",
+      "社会"
+    ]
+  }
+}

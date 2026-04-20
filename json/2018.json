@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "source_text": "2018.txt",
+    "text_length": 1776,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "中国共产党第十九次全国代表大会",
+      "type": "事件",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "2017 年,我们召开了中国共产党第十九次全国代表大会,开启了全面建设社会主义现代化国家新征程。"
+    },
+    {
+      "keyword": "脱贫攻坚",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 3,
+      "context_example": "到 2020 年我国现行标准下农村贫困人口实现脱贫,是我们的庄严承诺。"
+    },
+    {
+      "keyword": "改革开放 40 周年",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "2018 年,我们将迎来改革开放 40 周年。"
+    },
+    {
+      "keyword": "C919 大型客机",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "C919 大型客机飞上蓝天,量子计算机研制成功。"
+    },
+    {
+      "keyword": "港珠澳大桥",
+      "type": "事件",
+      "categories": [
+        "经济",
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "港珠澳大桥主体工程全线贯通,复兴号奔驰在祖国广袤的大地上。"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "大家都赞成共同推动构建人类命运共同体,以造福世界各国人民。"
+    },
+    {
+      "keyword": "国内生产总值",
+      "type": "名词",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "我国国内生产总值迈上 80 万亿元人民币的台阶。"
+    },
+    {
+      "keyword": "社会养老保险",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "社会养老保险已经覆盖 9 亿多人,基本医疗保险已经覆盖 13.5 亿人。"
+    },
+    {
+      "keyword": "香港特别行政区",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 2,
+      "context_example": "向香港特别行政区同胞、澳门特别行政区同胞、台湾同胞和海外侨胞致以新年的祝福！"
+    },
+    {
+      "keyword": "科技创新",
+      "type": "名词",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "科技创新、重大工程建设捷报频传。"
+    },
+    {
+      "keyword": "生态文明建设",
+      "type": "名词",
+      "categories": [
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "生态环境逐步改善,人民群众有了更多获得感、幸福感、安全感。"
+    },
+    {
+      "keyword": "开启新征程",
+      "type": "动宾短语",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "开启了全面建设社会主义现代化国家新征程。"
+    },
+    {
+      "keyword": "构建人类命运共同体",
+      "type": "动宾短语",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "大家都赞成共同推动构建人类命运共同体,以造福世界各国人民。"
+    },
+    {
+      "keyword": "日新月异",
+      "type": "形容词",
+      "categories": [
+        "经济",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "天道酬勤,日新月异。2017 年,我们召开了中国共产党第十九次全国代表大会。"
+    },
+    {
+      "keyword": "繁荣稳定",
+      "type": "形容词",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "香港保持了长期繁荣稳定,明天必将更加美好。"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 2,
+      "keywords": [
+        "脱贫攻坚",
+        "社会养老保险"
+      ]
+    },
+    "国际形势": {
+      "count": 2,
+      "keywords": [
+        "人类命运共同体",
+        "构建人类命运共同体"
+      ]
+    },
+    "经济": {
+      "count": 4,
+      "keywords": [
+        "改革开放 40 周年",
+        "港珠澳大桥",
+        "国内生产总值",
+        "日新月异"
+      ]
+    },
+    "科技": {
+      "count": 3,
+      "keywords": [
+        "C919 大型客机",
+        "港珠澳大桥",
+        "科技创新"
+      ]
+    },
+    "文化": {
+      "count": 0,
+      "keywords": []
+    },
+    "体育": {
+      "count": 0,
+      "keywords": []
+    },
+    "环境": {
+      "count": 1,
+      "keywords": [
+        "生态文明建设"
+      ]
+    },
+    "政治": {
+      "count": 5,
+      "keywords": [
+        "中国共产党第十九次全国代表大会",
+        "改革开放 40 周年",
+        "香港特别行政区",
+        "开启新征程",
+        "繁荣稳定"
+      ]
+    },
+    "社会": {
+      "count": 4,
+      "keywords": [
+        "脱贫攻坚",
+        "香港特别行政区",
+        "日新月异",
+        "繁荣稳定"
+      ]
+    },
+    "军事": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 15,
+    "type_distribution": {
+      "事件": 5,
+      "地名": 1,
+      "形容词": 2,
+      "名词": 5,
+      "动宾短语": 2
+    },
+    "top_categories": [
+      "政治",
+      "经济",
+      "社会"
+    ]
+  }
+}

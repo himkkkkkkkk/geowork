@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "source_text": "2025.txt",
+    "text_length": 1666,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "国内生产总值",
+      "type": "名词",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "国内生产总值预计超过 130 万亿元。"
+    },
+    {
+      "keyword": "高质量发展",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 2,
+      "context_example": "扎实推动高质量发展,我国经济回暖向好"
+    },
+    {
+      "keyword": "新能源汽车",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "新能源汽车年产量首次突破 1000 万辆"
+    },
+    {
+      "keyword": "嫦娥六号首次月背采样",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "嫦娥六号首次月背采样,梦想号探秘大洋"
+    },
+    {
+      "keyword": "乡村振兴",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "新型城镇化和乡村振兴相互融合、同频共振"
+    },
+    {
+      "keyword": "一带一路",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "推进高质量共建'一带一路'走深走实"
+    },
+    {
+      "keyword": "中国式现代化",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "中国式现代化必将在改革开放中开辟更加广阔的前景"
+    },
+    {
+      "keyword": "党的二十届三中全会",
+      "type": "事件",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "党的二十届三中全会胜利召开,吹响进一步全面深化改革的号角"
+    },
+    {
+      "keyword": "中非合作论坛北京峰会",
+      "type": "事件",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "成功举办中非合作论坛北京峰会"
+    },
+    {
+      "keyword": "澳门回归祖国 25 周年",
+      "type": "事件",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "在澳门回归祖国 25 周年之际,我再到濠江之畔"
+    },
+    {
+      "keyword": "基础养老金提高",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "基础养老金提高了,房贷利率下调了"
+    },
+    {
+      "keyword": "教育医疗",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "对大家关心的就业增收、'一老一小'、教育医疗等问题"
+    },
+    {
+      "keyword": "绿色低碳发展",
+      "type": "名词",
+      "categories": [
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "绿色低碳发展纵深推进,美丽中国画卷徐徐铺展"
+    },
+    {
+      "keyword": "巴黎奥运赛场",
+      "type": "地名",
+      "categories": [
+        "体育"
+      ],
+      "frequency": 1,
+      "context_example": "巴黎奥运赛场上,我国体育健儿奋勇争先"
+    },
+    {
+      "keyword": "海军、空军喜庆 75 岁生日",
+      "type": "事件",
+      "categories": [
+        "军事"
+      ],
+      "frequency": 1,
+      "context_example": "海军、空军喜庆 75 岁生日,人民子弟兵展现新风貌"
+    },
+    {
+      "keyword": "全球治理变革",
+      "type": "名词",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "积极推动全球治理变革,深化全球南方团结合作"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "构建人类命运共同体的参与者,共同开创世界的美好未来"
+    },
+    {
+      "keyword": "改革开放",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "我们乘着改革开放的时代大潮阔步前行"
+    },
+    {
+      "keyword": "十四五规划",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "2025 年,我们将全面完成'十四五'规划"
+    },
+    {
+      "keyword": "科技自立自强",
+      "type": "动宾短语",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "推动高水平科技自立自强,保持经济社会发展良好势头"
+    },
+    {
+      "keyword": "麦积山石窟",
+      "type": "地名",
+      "categories": [
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "麦积山石窟'东方微笑'跨越千年"
+    },
+    {
+      "keyword": "一国两制",
+      "type": "名词",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "坚定不移贯彻'一国两制'方针,保持香港、澳门长期繁荣稳定"
+    },
+    {
+      "keyword": "两岸同胞",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "两岸同胞一家亲,谁也无法割断我们的血脉亲情"
+    },
+    {
+      "keyword": "推动高质量发展",
+      "type": "动宾短语",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "聚精会神抓好高质量发展,推动高水平科技自立自强"
+    },
+    {
+      "keyword": "培育新质生产力",
+      "type": "动宾短语",
+      "categories": [
+        "科技",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "因地制宜培育新质生产力,新产业新业态新模式竞相涌现"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 2,
+      "keywords": [
+        "基础养老金提高",
+        "教育医疗"
+      ]
+    },
+    "国际形势": {
+      "count": 4,
+      "keywords": [
+        "一带一路",
+        "中非合作论坛北京峰会",
+        "全球治理变革",
+        "人类命运共同体"
+      ]
+    },
+    "经济": {
+      "count": 10,
+      "keywords": [
+        "国内生产总值",
+        "高质量发展",
+        "新能源汽车",
+        "乡村振兴",
+        "一带一路",
+        "中国式现代化",
+        "改革开放",
+        "十四五规划",
+        "推动高质量发展",
+        "培育新质生产力"
+      ]
+    },
+    "科技": {
+      "count": 4,
+      "keywords": [
+        "新能源汽车",
+        "嫦娥六号首次月背采样",
+        "科技自立自强",
+        "培育新质生产力"
+      ]
+    },
+    "文化": {
+      "count": 1,
+      "keywords": [
+        "麦积山石窟"
+      ]
+    },
+    "体育": {
+      "count": 1,
+      "keywords": [
+        "巴黎奥运赛场"
+      ]
+    },
+    "环境": {
+      "count": 1,
+      "keywords": [
+        "绿色低碳发展"
+      ]
+    },
+    "政治": {
+      "count": 8,
+      "keywords": [
+        "高质量发展",
+        "中国式现代化",
+        "党的二十届三中全会",
+        "澳门回归祖国 25 周年",
+        "改革开放",
+        "十四五规划",
+        "一国两制",
+        "两岸同胞"
+      ]
+    },
+    "社会": {
+      "count": 2,
+      "keywords": [
+        "乡村振兴",
+        "两岸同胞"
+      ]
+    },
+    "军事": {
+      "count": 1,
+      "keywords": [
+        "海军、空军喜庆 75 岁生日"
+      ]
+    }
+  },
+  "statistics": {
+    "total_keywords": 25,
+    "type_distribution": {
+      "事件": 5,
+      "地名": 2,
+      "形容词": 0,
+      "名词": 15,
+      "动宾短语": 3
+    },
+    "top_categories": [
+      "经济",
+      "政治",
+      "国际形势"
+    ]
+  }
+}

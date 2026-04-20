@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "source_text": "2021.txt",
+    "text_length": 1488,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "新冠肺炎疫情",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "社会",
+        "政治"
+      ],
+      "frequency": 3,
+      "context_example": "面对突如其来的新冠肺炎疫情,我们以人民至上、生命至上诠释了人间大爱"
+    },
+    {
+      "keyword": "脱贫攻坚",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "政治",
+        "社会"
+      ],
+      "frequency": 2,
+      "context_example": "决战脱贫攻坚取得决定性胜利"
+    },
+    {
+      "keyword": "天问一号",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "天问一号、嫦娥五号、奋斗者号等科学探测实现重大突破"
+    },
+    {
+      "keyword": "北京",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我在北京向大家致以新年的美好祝福"
+    },
+    {
+      "keyword": "极不平凡",
+      "type": "形容词",
+      "categories": [
+        "社会",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "2020 年是极不平凡的一年"
+    },
+    {
+      "keyword": "人民至上",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "我们以人民至上、生命至上诠释了人间大爱"
+    },
+    {
+      "keyword": "统筹疫情防控和经济社会发展",
+      "type": "动宾短语",
+      "categories": [
+        "民生",
+        "经济",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "我们克服疫情影响,统筹疫情防控和经济社会发展取得重大成果"
+    },
+    {
+      "keyword": "乡村振兴",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "民生",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "努力绘就乡村振兴的壮美画卷"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "我们比任何时候都更加深切体会到人类命运共同体的意义"
+    },
+    {
+      "keyword": "深化改革、扩大开放",
+      "type": "动宾短语",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "今后还要以更大气魄深化改革、扩大开放"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 5,
+      "keywords": [
+        "新冠肺炎疫情",
+        "脱贫攻坚",
+        "人民至上",
+        "统筹疫情防控和经济社会发展",
+        "乡村振兴"
+      ]
+    },
+    "国际形势": {
+      "count": 1,
+      "keywords": [
+        "人类命运共同体"
+      ]
+    },
+    "经济": {
+      "count": 3,
+      "keywords": [
+        "统筹疫情防控和经济社会发展",
+        "乡村振兴",
+        "深化改革、扩大开放"
+      ]
+    },
+    "科技": {
+      "count": 1,
+      "keywords": [
+        "天问一号"
+      ]
+    },
+    "文化": {
+      "count": 0,
+      "keywords": []
+    },
+    "体育": {
+      "count": 0,
+      "keywords": []
+    },
+    "环境": {
+      "count": 0,
+      "keywords": []
+    },
+    "政治": {
+      "count": 8,
+      "keywords": [
+        "新冠肺炎疫情",
+        "脱贫攻坚",
+        "北京",
+        "极不平凡",
+        "人民至上",
+        "统筹疫情防控和经济社会发展",
+        "人类命运共同体",
+        "深化改革、扩大开放"
+      ]
+    },
+    "社会": {
+      "count": 5,
+      "keywords": [
+        "新冠肺炎疫情",
+        "脱贫攻坚",
+        "北京",
+        "极不平凡",
+        "乡村振兴"
+      ]
+    },
+    "军事": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 10,
+    "type_distribution": {
+      "事件": 3,
+      "地名": 1,
+      "形容词": 1,
+      "名词": 3,
+      "动宾短语": 2
+    },
+    "top_categories": [
+      "政治",
+      "民生",
+      "社会"
+    ]
+  }
+}

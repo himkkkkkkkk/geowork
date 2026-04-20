@@ -1,0 +1,250 @@
+{
+  "metadata": {
+    "source_text": "2020.txt",
+    "text_length": 1993,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "全面建成小康社会",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "2020 年是具有里程碑意义的一年。我们将全面建成小康社会,实现第一个百年奋斗目标。"
+    },
+    {
+      "keyword": "脱贫攻坚",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "政治"
+      ],
+      "frequency": 2,
+      "context_example": "2020 年也是脱贫攻坚决战决胜之年。"
+    },
+    {
+      "keyword": "北京",
+      "type": "地名",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 3,
+      "context_example": "我在首都北京向大家送上新年的美好祝福！"
+    },
+    {
+      "keyword": "国内生产总值",
+      "type": "名词",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "我国国内生产总值预计将接近 100 万亿元人民币"
+    },
+    {
+      "keyword": "嫦娥四号",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "嫦娥四号在人类历史上第一次登陆月球背面"
+    },
+    {
+      "keyword": "5G 商用",
+      "type": "事件",
+      "categories": [
+        "科技",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "5G 商用加速推出"
+    },
+    {
+      "keyword": "个人所得税起征点",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "个人所得税起征点提高了"
+    },
+    {
+      "keyword": "垃圾分类",
+      "type": "事件",
+      "categories": [
+        "环境",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "垃圾分类引领着低碳生活新时尚"
+    },
+    {
+      "keyword": "国防和军队改革",
+      "type": "事件",
+      "categories": [
+        "军事",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "国防和军队改革扎实推进"
+    },
+    {
+      "keyword": "国庆大阅兵",
+      "type": "事件",
+      "categories": [
+        "军事",
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "我们进行国庆大阅兵"
+    },
+    {
+      "keyword": "一带一路",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "我们主办了第二届'一带一路'国际合作高峰论坛"
+    },
+    {
+      "keyword": "粤港澳大湾区",
+      "type": "地名",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "粤港澳大湾区建设按下快进键"
+    },
+    {
+      "keyword": "爱国主义",
+      "type": "名词",
+      "categories": [
+        "文化",
+        "政治"
+      ],
+      "frequency": 3,
+      "context_example": "爱国主义情感让我们热泪盈眶"
+    },
+    {
+      "keyword": "中国女排",
+      "type": "名词",
+      "categories": [
+        "体育"
+      ],
+      "frequency": 1,
+      "context_example": "以十一连胜夺取世界杯冠军的中国女排"
+    },
+    {
+      "keyword": "黄河流域生态保护",
+      "type": "事件",
+      "categories": [
+        "环境",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "黄河流域生态保护和高质量发展成为国家战略"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 4,
+      "keywords": [
+        "全面建成小康社会",
+        "脱贫攻坚",
+        "个人所得税起征点",
+        "垃圾分类"
+      ]
+    },
+    "国际形势": {
+      "count": 1,
+      "keywords": [
+        "一带一路"
+      ]
+    },
+    "经济": {
+      "count": 5,
+      "keywords": [
+        "国内生产总值",
+        "5G 商用",
+        "个人所得税起征点",
+        "一带一路",
+        "粤港澳大湾区"
+      ]
+    },
+    "科技": {
+      "count": 2,
+      "keywords": [
+        "嫦娥四号",
+        "5G 商用"
+      ]
+    },
+    "文化": {
+      "count": 2,
+      "keywords": [
+        "国庆大阅兵",
+        "爱国主义"
+      ]
+    },
+    "体育": {
+      "count": 1,
+      "keywords": [
+        "中国女排"
+      ]
+    },
+    "环境": {
+      "count": 2,
+      "keywords": [
+        "垃圾分类",
+        "黄河流域生态保护"
+      ]
+    },
+    "政治": {
+      "count": 7,
+      "keywords": [
+        "全面建成小康社会",
+        "脱贫攻坚",
+        "北京",
+        "国防和军队改革",
+        "粤港澳大湾区",
+        "爱国主义",
+        "黄河流域生态保护"
+      ]
+    },
+    "社会": {
+      "count": 1,
+      "keywords": [
+        "北京"
+      ]
+    },
+    "军事": {
+      "count": 2,
+      "keywords": [
+        "国防和军队改革",
+        "国庆大阅兵"
+      ]
+    }
+  },
+  "statistics": {
+    "total_keywords": 15,
+    "type_distribution": {
+      "事件": 9,
+      "地名": 2,
+      "形容词": 0,
+      "名词": 4,
+      "动宾短语": 0
+    },
+    "top_categories": [
+      "政治",
+      "经济",
+      "民生"
+    ]
+  }
+}

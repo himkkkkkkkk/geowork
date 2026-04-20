@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "source_text": "2017.txt",
+    "text_length": 1422,
+    "processed_date": "2026-04-13"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "十三五实现了开门红",
+      "type": "事件",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "2016 年,对中国人民来说,是非凡的一年,也是难忘的一年,'十三五'实现了开门红。"
+    },
+    {
+      "keyword": "中国天眼",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "2016 年,'中国天眼'落成启用"
+    },
+    {
+      "keyword": "二十国集团领导人第十一次峰会",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "在美丽的西子湖畔,我们举办了二十国集团领导人第十一次峰会"
+    },
+    {
+      "keyword": "脱贫攻坚",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "一年来,又有 1000 多万贫困人口实现了脱贫,奋战在脱贫攻坚一线的同志们辛苦了"
+    },
+    {
+      "keyword": "西子湖畔",
+      "type": "地名",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "在美丽的西子湖畔,我们举办了二十国集团领导人第十一次峰会"
+    },
+    {
+      "keyword": "美轮美奂",
+      "type": "形容词",
+      "categories": [
+        "文化"
+      ],
+      "frequency": 1,
+      "context_example": "向世界展示了美轮美奂的中国印象、中国风采"
+    },
+    {
+      "keyword": "经济",
+      "type": "名词",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 3,
+      "context_example": "推动我国经济增长继续走在世界前列"
+    },
+    {
+      "keyword": "推进全面深化改革",
+      "type": "动宾短语",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 2,
+      "context_example": "我们积极推进全面深化改革,供给侧结构性改革迈出重要步伐"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "秉持人类命运共同体的理念,把我们这个星球建设得更加和平、更加繁荣"
+    },
+    {
+      "keyword": "撸起袖子加油干",
+      "type": "动宾短语",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "大家撸起袖子加油干,我们就一定能够走好我们这一代人的长征路"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 1,
+      "keywords": [
+        "脱贫攻坚"
+      ]
+    },
+    "国际形势": {
+      "count": 2,
+      "keywords": [
+        "二十国集团领导人第十一次峰会",
+        "人类命运共同体"
+      ]
+    },
+    "经济": {
+      "count": 4,
+      "keywords": [
+        "十三五实现了开门红",
+        "脱贫攻坚",
+        "经济",
+        "推进全面深化改革"
+      ]
+    },
+    "科技": {
+      "count": 1,
+      "keywords": [
+        "中国天眼"
+      ]
+    },
+    "文化": {
+      "count": 1,
+      "keywords": [
+        "美轮美奂"
+      ]
+    },
+    "体育": {
+      "count": 0,
+      "keywords": []
+    },
+    "环境": {
+      "count": 0,
+      "keywords": []
+    },
+    "政治": {
+      "count": 3,
+      "keywords": [
+        "十三五实现了开门红",
+        "二十国集团领导人第十一次峰会",
+        "推进全面深化改革"
+      ]
+    },
+    "社会": {
+      "count": 2,
+      "keywords": [
+        "西子湖畔",
+        "撸起袖子加油干"
+      ]
+    },
+    "军事": {
+      "count": 0,
+      "keywords": []
+    }
+  },
+  "statistics": {
+    "total_keywords": 10,
+    "type_distribution": {
+      "事件": 4,
+      "地名": 1,
+      "形容词": 1,
+      "名词": 2,
+      "动宾短语": 2
+    },
+    "top_categories": [
+      "经济",
+      "政治",
+      "国际形势"
+    ]
+  }
+}

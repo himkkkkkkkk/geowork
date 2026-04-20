@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "source_text": "2015.txt",
+    "text_length": 1580,
+    "processed_date": "2023-10-05"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "南水北调中线一期工程正式通水",
+      "type": "事件",
+      "categories": [
+        "民生",
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "12 月 12 日,南水北调中线一期工程正式通水,沿线 40 多万人移民搬迁"
+    },
+    {
+      "keyword": "北京亚太经合组织领导人非正式会议",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "主办了北京亚太经合组织领导人非正式会议"
+    },
+    {
+      "keyword": "改革",
+      "type": "名词",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 5,
+      "context_example": "我们锐意推进改革,啃下了不少硬骨头"
+    },
+    {
+      "keyword": "反腐败斗争",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 2,
+      "context_example": "加大反腐败斗争力度,以零容忍的态度严惩腐败分子"
+    },
+    {
+      "keyword": "全国各族人民",
+      "type": "地名",
+      "categories": [
+        "社会",
+        "政治"
+      ],
+      "frequency": 2,
+      "context_example": "向全国各族人民,向香港特别行政区同胞和澳门特别行政区同胞"
+    },
+    {
+      "keyword": "扶贫开发",
+      "type": "名词",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "特别是要做好扶贫开发和基本生活保障工作"
+    },
+    {
+      "keyword": "全面推进依法治国",
+      "type": "动宾短语",
+      "categories": [
+        "政治",
+        "社会"
+      ],
+      "frequency": 2,
+      "context_example": "我们要全面推进依法治国,用法治保障人民权益"
+    },
+    {
+      "keyword": "云南鲁甸地震",
+      "type": "事件",
+      "categories": [
+        "社会",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "云南鲁甸地震就造成了 600 多人遇难"
+    },
+    {
+      "keyword": "马航 MH370 航班失踪",
+      "type": "事件",
+      "categories": [
+        "社会",
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "马航 MH370 航班失踪,150 多名同胞下落不明"
+    },
+    {
+      "keyword": "令人难忘的",
+      "type": "形容词",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "2014 年是令人难忘的"
+    },
+    {
+      "keyword": "蛮拼的",
+      "type": "形容词",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "我们的各级干部也是蛮拼的"
+    },
+    {
+      "keyword": "埃博拉疫情",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "民生"
+      ],
+      "frequency": 1,
+      "context_example": "非洲发生了埃博拉疫情,我们给予帮助"
+    },
+    {
+      "keyword": "和平",
+      "type": "名词",
+      "categories": [
+        "国际形势",
+        "社会"
+      ],
+      "frequency": 3,
+      "context_example": "让所有的孩子都能在和平的阳光下茁壮成长"
+    },
+    {
+      "keyword": "推进改革",
+      "type": "动宾短语",
+      "categories": [
+        "经济",
+        "政治"
+      ],
+      "frequency": 2,
+      "context_example": "我们锐意推进改革,啃下了不少硬骨头"
+    },
+    {
+      "keyword": "正风肃纪",
+      "type": "动宾短语",
+      "categories": [
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "我们着力正风肃纪,重点反对形式主义"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 5,
+      "keywords": [
+        "南水北调中线一期工程正式通水",
+        "扶贫开发",
+        "云南鲁甸地震",
+        "埃博拉疫情",
+        "和平"
+      ]
+    },
+    "政治": {
+      "count": 6,
+      "keywords": [
+        "改革",
+        "反腐败斗争",
+        "全国各族人民",
+        "全面推进依法治国",
+        "正风肃纪",
+        "推进改革"
+      ]
+    },
+    "国际形势": {
+      "count": 4,
+      "keywords": [
+        "北京亚太经合组织领导人非正式会议",
+        "马航 MH370 航班失踪",
+        "埃博拉疫情",
+        "和平"
+      ]
+    },
+    "社会": {
+      "count": 7,
+      "keywords": [
+        "反腐败斗争",
+        "全国各族人民",
+        "扶贫开发",
+        "全面推进依法治国",
+        "云南鲁甸地震",
+        "马航 MH370 航班失踪",
+        "和平"
+      ]
+    },
+    "经济": {
+      "count": 3,
+      "keywords": [
+        "北京亚太经合组织领导人非正式会议",
+        "改革",
+        "推进改革"
+      ]
+    },
+    "环境": {
+      "count": 1,
+      "keywords": [
+        "南水北调中线一期工程正式通水"
+      ]
+    }
+  },
+  "statistics": {
+    "total_keywords": 15,
+    "type_distribution": {
+      "事件": 4,
+      "地名": 1,
+      "形容词": 2,
+      "名词": 5,
+      "动宾短语": 3
+    },
+    "top_categories": [
+      "社会",
+      "政治",
+      "民生"
+    ]
+  }
+}

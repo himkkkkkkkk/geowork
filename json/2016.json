@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "source_text": "2016.txt",
+    "text_length": 1580,
+    "processed_date": "2023-10-05"
+  },
+  "extracted_keywords": [
+    {
+      "keyword": "抗日战争暨世界反法西斯战争胜利 70 周年",
+      "type": "事件",
+      "categories": [
+        "文化",
+        "政治"
+      ],
+      "frequency": 1,
+      "context_example": "这一年,我们隆重纪念了中国人民抗日战争暨世界反法西斯战争胜利 70 周年,举行了盛大阅兵"
+    },
+    {
+      "keyword": "北京获得第 24 届冬奥会举办权",
+      "type": "事件",
+      "categories": [
+        "体育"
+      ],
+      "frequency": 1,
+      "context_example": "这一年,北京获得第 24 届冬奥会举办权,人民币纳入国际货币基金组织特别提款权货币篮子"
+    },
+    {
+      "keyword": "C919 大型客机总装下线",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "我国自主研制的 C919 大型客机总装下线,中国超级计算机破世界纪录蝉联六连冠"
+    },
+    {
+      "keyword": "屠呦呦获得诺贝尔奖",
+      "type": "事件",
+      "categories": [
+        "科技"
+      ],
+      "frequency": 1,
+      "context_example": "屠呦呦成为我国首位获得诺贝尔奖的科学家……这说明,只要坚持,梦想总是可以实现的"
+    },
+    {
+      "keyword": "裁军 30 万",
+      "type": "事件",
+      "categories": [
+        "军事"
+      ],
+      "frequency": 1,
+      "context_example": "我们全面实施改革强军战略,宣布裁军 30 万"
+    },
+    {
+      "keyword": "两岸领导人会面",
+      "type": "事件",
+      "categories": [
+        "政治",
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "我和马英九先生在新加坡会面,实现了跨越 66 年时空的握手"
+    },
+    {
+      "keyword": "一带一路建设",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "推动一带一路建设取得实质性进展,参与了联合国 2030 年可持续发展议程"
+    },
+    {
+      "keyword": "联合国 2030 年可持续发展议程",
+      "type": "事件",
+      "categories": [
+        "国际形势",
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "参与了联合国 2030 年可持续发展议程、应对全球气候变化等国际事务"
+    },
+    {
+      "keyword": "北京",
+      "type": "地名",
+      "categories": [
+        "经济",
+        "体育"
+      ],
+      "frequency": 2,
+      "context_example": "这一年,北京获得第 24 届冬奥会举办权"
+    },
+    {
+      "keyword": "新加坡",
+      "type": "地名",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 1,
+      "context_example": "我和马英九先生在新加坡会面,实现了跨越 66 年时空的握手"
+    },
+    {
+      "keyword": "天津港",
+      "type": "地名",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "天津港特别重大火灾爆炸、深圳滑坡等事故造成不少同胞失去了生命"
+    },
+    {
+      "keyword": "深圳",
+      "type": "地名",
+      "categories": [
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "天津港特别重大火灾爆炸、深圳滑坡等事故造成不少同胞失去了生命"
+    },
+    {
+      "keyword": "改革",
+      "type": "名词",
+      "categories": [
+        "政治",
+        "经济"
+      ],
+      "frequency": 5,
+      "context_example": "改革全面发力,司法体制改革继续深化,三严三实专题教育推动了政治生态改善"
+    },
+    {
+      "keyword": "扶贫",
+      "type": "名词",
+      "categories": [
+        "民生"
+      ],
+      "frequency": 3,
+      "context_example": "我们吹响了打赢扶贫攻坚战的号角,全党全国要勠力同心,着力补齐这块短板"
+    },
+    {
+      "keyword": "人类命运共同体",
+      "type": "名词",
+      "categories": [
+        "国际形势"
+      ],
+      "frequency": 2,
+      "context_example": "共同构建各国人民共有共享的人类命运共同体"
+    },
+    {
+      "keyword": "保障人民生命财产安全",
+      "type": "动宾短语",
+      "categories": [
+        "民生",
+        "社会"
+      ],
+      "frequency": 1,
+      "context_example": "党和政府一定会继续努力,切实保障人民生命财产安全、保障人民生活改善"
+    },
+    {
+      "keyword": "推进结构性改革",
+      "type": "动宾短语",
+      "categories": [
+        "经济"
+      ],
+      "frequency": 1,
+      "context_example": "着力推进结构性改革,着力推进改革开放,着力促进社会公平正义"
+    },
+    {
+      "keyword": "绿水青山",
+      "type": "形容词",
+      "categories": [
+        "环境"
+      ],
+      "frequency": 1,
+      "context_example": "着力营造政治上的绿水青山,为全面建成小康社会决胜阶段开好局、起好步"
+    }
+  ],
+  "category_summary": {
+    "民生": {
+      "count": 5,
+      "keywords": [
+        "扶贫",
+        "贫困人口",
+        "保障人民生命财产安全",
+        "打赢扶贫攻坚战",
+        "困难群众"
+      ]
+    },
+    "经济": {
+      "count": 7,
+      "keywords": [
+        "经济增长",
+        "改革",
+        "结构性改革",
+        "人民币",
+        "国际货币基金组织",
+        "特别提款权",
+        "十二五规划"
+      ]
+    },
+    "国际形势": {
+      "count": 6,
+      "keywords": [
+        "一带一路建设",
+        "人类命运共同体",
+        "两岸领导人会面",
+        "联合国 2030 年可持续发展议程",
+        "新加坡",
+        "中国"
+      ]
+    },
+    "科技": {
+      "count": 5,
+      "keywords": [
+        "C919 大型客机总装下线",
+        "屠呦呦获得诺贝尔奖",
+        "超级计算机",
+        "暗物质探测卫星",
+        "诺贝尔奖"
+      ]
+    },
+    "文化": {
+      "count": 2,
+      "keywords": [
+        "抗日战争暨世界反法西斯战争胜利 70 周年",
+        "盛大阅兵"
+      ]
+    },
+    "体育": {
+      "count": 1,
+      "keywords": [
+        "北京获得第 24 届冬奥会举办权"
+      ]
+    },
+    "环境": {
+      "count": 3,
+      "keywords": [
+        "绿水青山",
+        "联合国 2030 年可持续发展议程",
+        "应对全球气候变化"
+      ]
+    },
+    "政治": {
+      "count": 6,
+      "keywords": [
+        "改革",
+        "司法体制",
+        "反腐败斗争",
+        "小康社会",
+        "两岸关系",
+        "政治生态"
+      ]
+    },
+    "社会": {
+      "count": 4,
+      "keywords": [
+        "东方之星号客轮翻沉",
+        "天津港特别重大火灾爆炸",
+        "深圳滑坡",
+        "保障人民生命财产安全"
+      ]
+    },
+    "军事": {
+      "count": 1,
+      "keywords": [
+        "裁军 30 万"
+      ]
+    }
+  },
+  "statistics": {
+    "total_keywords": 18,
+    "type_distribution": {
+      "事件": 8,
+      "地名": 4,
+      "形容词": 1,
+      "名词": 3,
+      "动宾短语": 2
+    },
+    "top_categories": [
+      "经济",
+      "政治",
+      "国际形势"
+    ]
+  }
+}
